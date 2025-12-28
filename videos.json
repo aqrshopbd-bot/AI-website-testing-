@@ -1,0 +1,8 @@
+[
+    { "id": 1, "title": "Big Buck Bunny", "description": "A classic open-source animation.", "duration": "10:34", "thumbnail": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/BigBuckBunny.jpg", "filePath": "BigBuckBunny.mp4", "category": "Animation" },
+    { "id": 2, "title": "Elephants Dream", "description": "Another great open-source movie.", "duration": "10:53", "thumbnail": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ElephantsDream.jpg", "filePath": "ElephantsDream.mp4", "category": "Animation" },
+    { "id": 3, "title": "For Bigger Blazes", "description": "A fun, short animation.", "duration": "0:15", "thumbnail": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerBlazes.jpg", "filePath": "ForBiggerBlazes.mp4", "category": "Animation" },
+    { "id": 4, "title": "For Bigger Escapes", "description": "A short, action-packed animation.", "duration": "0:15", "thumbnail": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerEscapes.jpg", "filePath": "ForBiggerEscapes.mp4", "category": "Action" },
+    { "id": 5, "title": "For Bigger Fun", "description": "A lighthearted, fun animation.", "duration": "1:00", "thumbnail": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerFun.jpg", "filePath": "ForBiggerFun.mp4", "category": "Comedy" },
+    { "id": 6, "title": "For Bigger Joyrides", "description": "An exciting, fast-paced animation.", "duration": "0:15", "thumbnail": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ForBiggerJoyrides.jpg", "filePath": "ForBiggerJoyrides.mp4", "category": "Action" }
+]
