@@ -1,60 +1,36 @@
-# Video Streaming Website
+# 1xBet-Like High-Performance Platform Architecture
 
-This is a video streaming website that uses Node.js, Express, and Bunny.net for secure video delivery.
+This document outlines the system architecture for a high-performance betting and gaming platform, designed for educational purposes. The architecture is based on a microservices approach, ensuring scalability, maintainability, and clear separation of concerns.
 
-## Features
+## Table of Contents
 
-- Home page with a grid of video thumbnails
-- Secure video player with token-authenticated Bunny.net URLs
-- User login system to protect video content
-- Search and category pages for video filtering
-- Responsive, mobile-friendly design
+- [High-Level System Architecture](#high-level-system-architecture)
+- [Service Interaction Diagram](#service-interaction-diagram)
+- [API Structure](#api-structure)
+- [Database Schema](#database-schema)
+- [Deployment Strategy](#deployment-strategy)
+- [Scalability and Security Notes](#scalability-and-security-notes)
 
-## Setup Instructions
+## High-Level System Architecture
 
-### 1. Clone the Repository
+For a detailed overview of the system architecture, please see the [High-Level System Architecture](docs/high-level-architecture.md) document.
 
-```bash
-git clone <repository-url>
-cd <repository-directory>
-```
+## Service Interaction Diagram
 
-### 2. Install Dependencies
+The service interaction diagram, illustrating the communication patterns between microservices, can be found in the [Service Interaction Diagram](docs/service-interaction-diagram.md) document.
 
-Install the required npm packages by running:
+## API Structure
 
-```bash
-npm install
-```
+The detailed API structure for each microservice is defined in the [API Structure](docs/api-structure.md) document.
 
-### 3. Configure Environment Variables
+## Database Schema
 
-Create a `.env` file in the root of the project and add the following environment variables. You can use the `.env.example` file as a template.
+The logical database schema for the platform is outlined in the [Database Schema](docs/database-schema.md) document.
 
-```
-# Bunny.net Configuration
-BUNNY_PULL_ZONE_HOSTNAME=your-pull-zone.b-cdn.net
-BUNNY_SECURITY_KEY=your-security-key
+## Deployment Strategy
 
-# Session Configuration
-SESSION_SECRET=a-secure-secret-key-that-you-should-change
-```
+Our deployment strategy, based on containerization and orchestration, is detailed in the [Deployment Strategy](docs/deployment-strategy.md) document.
 
-Replace the placeholder values with your actual Bunny.net credentials and a secure session secret.
+## Scalability and Security Notes
 
-### 4. Start the Server
-
-Once you have configured the environment variables, you can start the server by running:
-
-```bash
-node app.js
-```
-
-The application will be running on `http://localhost:3000`.
-
-## User Credentials
-
-You can log in with the following credentials:
-
--   **Email:** `user@example.com`
--   **Password:** `password`
+For an overview of the scalability and security measures in place, please refer to the [Scalability and Security Notes](docs/scalability-and-security.md) document.
